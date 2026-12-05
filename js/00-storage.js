@@ -2,8 +2,7 @@
 const cafeStorage = (() => {
   const schema = cafeStorageSchema;
   const rowsByWorkspace = new Map();
-  const useServer = /^https?:$/.test(location.protocol);
-  let databasePromise;
+const useServer = false;  let databasePromise;
   let currentRegistry = null;
   let queuedWrites = Promise.resolve();
   let syncPromise;
