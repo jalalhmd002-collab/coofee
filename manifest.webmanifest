@@ -1,0 +1,12 @@
+{
+  "name": "دفتر المقهى - البداية النظيفة",
+  "short_name": "البداية النظيفة",
+  "description": "نسخة نظيفة مستقلة لنظام المقهى.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f8b8d",
+  "icons": []
+}
